@@ -1,0 +1,15 @@
+
+def menu():
+    print("=" * 50)
+    print("FILE MANAGER APPLICATION")
+    print("=" * 50)
+    print("\t1. ORGANIZE FILES")
+    print("\t2. CREATE FOLDER")
+    print("\t3. RENAME FILE OR FOLDER")
+    print("\t4. MOVE FILES")
+    print("\t5. COPY FILES")
+    print("\t6. DELETE FILE")
+    print("\t7. SEARCH FILES")
+    print("\t8. SORT FILES")
+    print("\t9. EXIT")
+    print("=" * 50)
